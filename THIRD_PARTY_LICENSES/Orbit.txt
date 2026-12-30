@@ -1,0 +1,16 @@
+Orbit Browser v3 (com.orbit.browser)
+
+The official universal APK is bundled at:
+app/src/main/assets/vm_apps/orbit-3-universal.apk
+
+Upstream source and release:
+https://github.com/egeeuzun/orbit
+https://github.com/egeeuzun/orbit/releases/tag/v3
+
+Orbit is distributed under the Mozilla Public License 2.0. The full license
+text is included as MPL-2.0.txt. Orbit's README identifies the bundled uBlock
+Origin filter lists as GPL-3.0; the full GPL-3.0 text is in the repository
+root LICENSE.
+
+Release APK SHA-256:
+1a32a78894dc7227804da9912a1094e527d455d954f3614d72a31adfeae8cc38

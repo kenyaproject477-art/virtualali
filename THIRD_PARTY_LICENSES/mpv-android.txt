@@ -1,0 +1,17 @@
+mpv-android, release 2026-09-17 (is.xyz.mpv)
+
+Bundled ARM64 and ARMv7 release APKs:
+app/src/main/assets/vm_apps/app-default-arm64-v8a-release.apk
+app/src/main/assets/vm_apps/app-default-armeabi-v7a-release.apk
+
+Upstream source and release:
+https://github.com/mpv-android/mpv-android
+https://github.com/mpv-android/mpv-android/releases/tag/2026-09-17
+
+mpv-android is MIT-licensed. The license text is included as MIT.txt. The app
+also incorporates third-party media components; their source and notices are
+available from the upstream project and its release documentation.
+
+Release APK SHA-256:
+arm64-v8a: 0b0e0a534dd6b8d2b117f06952e0600064ad97702e48bff02543e3e32107803d
+armeabi-v7a: 30c63f5528530f56cdece5d6466c749976f01bdcd8c8e67ae76e70a54b7243aa

@@ -36,7 +36,25 @@ The `Bcore`, `black-reflection`, and `compiler` modules are included in this
 repository and wired into `:app`. The Alimsuni screen is reachable from the
 floating button on the main dialer screen. It supports cloning visible installed
 apps, installing a selected APK into the virtual environment, launching virtual
-apps, listing virtual apps, and toggling the engine's GMS support.
+apps, listing virtual apps in an icon grid, and toggling the engine's GMS
+support. Host apps available to clone are also shown in an icon grid. Each
+virtual app can be opened or selected from its menu to clear data or uninstall
+it. The screen also provides an explicit virtual desktop launch action and a
+virtual settings hub. A floating Back/Home bar
+appears over active virtual apps and hides when they are paused or closed. The
+dialer remains the normal home screen; the virtual desktop does not launch
+automatically.
+
+The desktop launch action installs bundled KISS Launcher v3.30.4, Orbit Browser
+v3, and mpv-android from `app/src/main/assets/vm_apps/` into the virtual
+environment on first launch. Orbit is a lightweight WebView-based browser.
+mpv-android supports background audio and Picture-in-Picture video playback.
+The mpv APK is selected for ARM64 or ARMv7 devices; unsupported CPU
+architectures are reported without preventing the desktop from launching.
+Camera, microphone, and media permissions are requested from the host before
+launching the desktop; denied camera access prevents the launch. Bcore
+compatibility and playback behavior still depend on the Android device and
+cannot be guaranteed crash-free without testing there.
 
 Android package visibility is enabled so the clone picker can enumerate installed
 apps. Distribution through Google Play may require declaring and qualifying for

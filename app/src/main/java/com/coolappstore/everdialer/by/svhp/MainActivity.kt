@@ -1067,8 +1067,9 @@ open class MainActivity : FragmentActivity() {
                                     )
                                     AlimsuniFloatingButton(
                                         modifier = Modifier
-                                            .align(Alignment.BottomEnd)
-                                            .padding(end = 16.dp, bottom = 16.dp)
+                                            .align(Alignment.TopEnd)
+                                            .windowInsetsPadding(WindowInsets.statusBars.only(WindowInsetsSides.Top))
+                                            .padding(top = 72.dp, end = 16.dp)
                                     )
                                 }
                             }

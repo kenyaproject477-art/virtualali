@@ -1,0 +1,13 @@
+KISS Launcher (fr.neamar.kiss), version v3.30.4
+
+The official release APK is bundled at:
+app/src/main/assets/vm_apps/KISS-v3.30.4.apk
+
+Upstream project and source:
+https://github.com/Neamar/KISS
+
+License: GNU General Public License, version 3.0 (GPL-3.0).
+The full license text is included in the repository root as LICENSE.
+
+Release APK SHA-256:
+f44f642198e661db35c3f8f0725303ba33fc9c110416729762ac802d40907c2a

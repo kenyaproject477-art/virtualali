@@ -50,6 +50,7 @@ class RivoApp : Application() {
         } catch (error: Throwable) {
             error.printStackTrace()
         }
+        BlackBoxCore.get().addAppLifecycleCallback(VirtualNavigationOverlay())
         AppFeatures.init(this)
         startKoin {
             androidContext(this@RivoApp)
