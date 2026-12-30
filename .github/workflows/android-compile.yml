@@ -23,4 +23,4 @@ jobs:
       - name: Install Android SDK 36
         run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
       - name: Compile GitHub debug Kotlin
-        run: bash ./gradlew :app:compileGithubDebugKotlin --no-daemon
+        run: bash ./gradlew :app:assembleGithubDebug --no-daemon
